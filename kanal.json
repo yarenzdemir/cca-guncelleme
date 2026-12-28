@@ -1,0 +1,4 @@
+{
+ "icerik": "{\"surum\":\"1.3.1\",\"tarih\":1798414565931,\"notlar\":[\"Uzun veya yoğun çağrılarda bilgisayar yetişemezse cümleler artık kaybolmuyor: çağrı bitince çözülüp konuşulduğu ana yazılıyor.\",\"Takılıp yinelenen cümleler tek satır yazılıyor. Gürültülü telefon kayıtlarında kelime hatası %31,5’ten %25,5’e indi.\",\"CCA Asistan’ın pencere başlığı ve hesap açma ekranı düzeltildi.\"],\"sunucu\":{\"surum\":\"1.3.1\",\"dosya\":\"paket/sunucu-1.3.1.ccap\",\"boyut\":873276,\"sha256\":\"5a302087c7c7a06e837d551023eeb728f0588995cb7500dedb5070b93e11dbcc\",\"taban\":\"1.3.0\"},\"asistan\":{\"surum\":\"1.3.1\",\"dosya\":\"paket/asistan-1.3.1.ccap\",\"boyut\":4562853,\"sha256\":\"826ef3b99027de80edfe63b45a375d60102ee402c2a783856a9ba915dde3e768\",\"taban\":\"1.3.0\"}}",
+ "imza": "fszzapFrWUtf69x2hj13TwwnKoEifHXLxOgaqx3TYyTOtQMIOKX7qh/5kiZRzbiNe3GYmacYMQi89WriBLrvAg=="
+}
