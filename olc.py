@@ -20,7 +20,7 @@ import soundfile as sf
 with tarfile.open(a) as t:
     for m in t:
         n=os.path.basename(m.name)
-        if n in R and R[n] not in gor and len(F)<100:
+        if n in R and R[n] not in gor and len(F)<50:
             gor.add(R[n]); x,sr=sf.read(io.BytesIO(t.extractfile(m).read()),dtype='float32'); 
             if len(x)/sr>20: continue
             F.append({'dosya':n,'ref':R[n],'kos':'fleurs','kat':'fleurs','terim':[],'sayi':[]}); S[n]=telefon(x,sr)
@@ -35,14 +35,14 @@ def kos(ad,f):
 def ct2(yol,tip='int8'):
     from faster_whisper import WhisperModel; from faster_whisper.tokenizer import Tokenizer
     M=WhisperModel(yol,device='cpu',compute_type=tip,cpu_threads=T); tk=Tokenizer(M.hf_tokenizer,True,task='transcribe',language='tr')
-    def yap(kirp=False,beam=1,ozel=False):
+    def yap(kirp=False,beam=1,ozel=False,enaz=300):
         P=list(tk.sot_sequence)+[tk.no_timestamps]
         if ozel: P=[tk.sot_prev]+tk.encode(' '+OZ)+P
         def f(x):
             n=int(len(x)/160)+1
-            if kirp: x=np.concatenate([x,np.zeros(int(16000*1.5),np.float32)])
+            if kirp: x=np.concatenate([x,np.zeros(16000*30,np.float32)])
             fe=M.feature_extractor(x)[:, :] if False else M.feature_extractor(x)
-            if kirp: fe=fe[:,:min(3000,max(300,n+140))]
+            if kirp: fe=fe[:,:min(3000,max(enaz,n+200))]
             else:
                 fe=fe[:,:3000]; fe=np.pad(fe,((0,0),(0,3000-fe.shape[1]))) if fe.shape[1]<3000 else fe
             enc=M.encode(np.ascontiguousarray(fe)) 
@@ -60,14 +60,7 @@ def dene(ad,g):
     try: kos(ad,g())
     except Exception as e: import traceback; traceback.print_exc(); print('HATA',ad,e,flush=True)
 g=sys.argv[1]
-if g=='hizli':
-    subprocess.run('curl -sL https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/sherpa-onnx-whisper-turbo.tar.bz2 | tar xj',shell=True,check=True)
-    dene('eski-turbo',lambda:sherpa('sherpa-onnx-whisper-turbo','turbo'))
-    fp=snapshot_download('darkem0/whisperturbo-fp',allow_patterns=['formats/ct2-int8/*','LICENSE*','NOTICE*'])+'/formats/ct2-int8'; y=ct2(fp)
-    dene('fp-tam',lambda:y()); dene('fp-kirpik',lambda:y(True)); dene('fp-kirpik-beam5',lambda:y(True,5)); dene('fp-kirpik-sozluk',lambda:y(True,1,True)); dene('fp-tam-sozluk',lambda:y(False,1,True))
-else:
-    m=g
-    if m=='eski-large':
-        subprocess.run('curl -sL https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/sherpa-onnx-whisper-large-v3.tar.bz2 | tar xj',shell=True,check=True); dene(m,lambda:sherpa('sherpa-onnx-whisper-large-v3','large-v3'))
-    else:
-        y=ct2(snapshot_download('turkish-sa-asr/'+m,allow_patterns=['ct2/*','LICENSE*'])+'/ct2'); dene(m+'-kirpik',lambda:y(True)); dene(m+'-tam',lambda:y())
+if g=='fp': y=ct2(snapshot_download('darkem0/whisperturbo-fp',allow_patterns=['formats/ct2-int8/*'])+'/formats/ct2-int8')
+else: y=ct2(snapshot_download('turkish-sa-asr/bitig-large-v1.0',allow_patterns=['ct2/*'])+'/ct2')
+for e in (800,1200,1600,2000): dene(f'{g}-{e//100}sn',lambda:y(True,1,False,e))
+for e in (1200,1600): dene(f'{g}-{e//100}sn-sozluk',lambda:y(True,1,True,e))

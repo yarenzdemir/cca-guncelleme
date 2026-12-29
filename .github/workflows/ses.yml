@@ -3,7 +3,7 @@ on: {push: {branches: [deneme-ses]}}
 permissions: {contents: read}
 jobs:
   olc:
-    strategy: {fail-fast: false, matrix: {g: [hizli, eski-large, bitig-large-v1.0, kashgari-large-v1.0]}}
+    strategy: {fail-fast: false, matrix: {g: [fp, bitig]}}
     runs-on: ubuntu-latest
     timeout-minutes: 90
     steps:
