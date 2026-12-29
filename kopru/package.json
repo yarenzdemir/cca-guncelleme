@@ -1,9 +1,0 @@
-{
-  "name": "cca-kopru",
-  "version": "1.0.0",
-  "private": true,
-  "type": "module",
-  "description": "CCA köprüsü: CCA Sunucu ile CCA Asistan'ı işletme koduyla buluşturur. İçerik uçtan uca şifrelidir.",
-  "scripts": { "deploy": "wrangler deploy" },
-  "devDependencies": { "wrangler": "^4.0.0" }
-}

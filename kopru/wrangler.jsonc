@@ -1,7 +1,0 @@
-{
-  "name": "cca-kopru",
-  "main": "src/index.js",
-  "compatibility_date": "2026-06-01",
-  "durable_objects": { "bindings": [{ "name": "OFIS", "class_name": "Ofis" }] },
-  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Ofis"] }]
-}

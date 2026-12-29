@@ -1,0 +1,16 @@
+name: ses
+on: {push: {branches: [deneme-ses]}}
+permissions: {contents: read}
+jobs:
+  olc:
+    strategy: {fail-fast: false, matrix: {g: [hizli, eski-large, bitig-large-v1.0, kashgari-large-v1.0]}}
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - run: pip install -q faster-whisper sherpa-onnx huggingface_hub soundfile scipy && lscpu | grep 'Model name' && nproc
+      - run: python olc.py ${{ matrix.g }}
+      - if: always()
+        run: for f in sonuc-*.json; do echo "METIN $(python -c "import json,sys;d=json.load(open('$f'));print(d['ad'],json.dumps({k:v for k,v in d['metin'].items() if k.endswith('.ul')},ensure_ascii=False))")"; done

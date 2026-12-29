@@ -1,0 +1,303 @@
+[
+{
+"dosya": "00-gurultu.ul",
+"kat": "genel",
+"kos": "gurultu",
+"ses": "fettah",
+"ref": "İyi günler, bir konuda yardımınızı rica edecektim.",
+"terim": [
+"yardımınızı"
+],
+"sayi": []
+},
+{
+"dosya": "02-telefon.ul",
+"kat": "genel",
+"kos": "telefon",
+"ses": "dfki",
+"ref": "Yok, denedim ama hiçbir değişiklik olmadı.",
+"terim": [
+"değişiklik"
+],
+"sayi": []
+},
+{
+"dosya": "04-telefon.ul",
+"kat": "genel",
+"kos": "telefon",
+"ses": "fettah",
+"ref": "Şu an ekranda hiçbir şey yazmıyor, sadece dönüp duruyor.",
+"terim": [
+"ekranda"
+],
+"sayi": []
+},
+{
+"dosya": "06-gurultu.ul",
+"kat": "genel",
+"kos": "gurultu",
+"ses": "fettah",
+"ref": "Müşteriler bekliyor, acil çözmemiz lazım.",
+"terim": [
+"müşteriler",
+"acil"
+],
+"sayi": []
+},
+{
+"dosya": "08-telefon.ul",
+"kat": "terim",
+"kos": "telefon",
+"ses": "dfki",
+"ref": "Adisyon kapatılırken ödeme tipi ekranı gelmiyor.",
+"terim": [
+"adisyon",
+"ödeme",
+"tipi"
+],
+"sayi": []
+},
+{
+"dosya": "10-telefon.ul",
+"kat": "terim",
+"kos": "telefon",
+"ses": "fettah",
+"ref": "Barkod okuyucu ürünü okutunca iki kere yazıyor.",
+"terim": [
+"barkod",
+"okuyucu"
+],
+"sayi": []
+},
+{
+"dosya": "12-gurultu.ul",
+"kat": "terim",
+"kos": "gurultu",
+"ses": "fettah",
+"ref": "Karekod menüde ürün görselleri görünmüyor.",
+"terim": [
+"karekod",
+"menüde",
+"görselleri"
+],
+"sayi": []
+},
+{
+"dosya": "14-telefon.ul",
+"kat": "terim",
+"kos": "telefon",
+"ses": "dfki",
+"ref": "Masaları birleştirdik, sonra hesabı bölemedik.",
+"terim": [
+"masaları",
+"hesabı"
+],
+"sayi": []
+},
+{
+"dosya": "16-telefon.ul",
+"kat": "ingilizce",
+"kos": "telefon",
+"ses": "fettah",
+"ref": "Routerı kapatıp açtım, Wi-Fi bağlantısı yine kopuyor.",
+"terim": [
+"router",
+"wi fi"
+],
+"sayi": []
+},
+{
+"dosya": "18-gurultu.ul",
+"kat": "ingilizce",
+"kos": "gurultu",
+"ses": "fettah",
+"ref": "Tabletteki uygulama sync hatası veriyor, senkron olmuyor.",
+"terim": [
+"sync",
+"senkron"
+],
+"sayi": []
+},
+{
+"dosya": "20-telefon.ul",
+"kat": "ingilizce",
+"kos": "telefon",
+"ses": "dfki",
+"ref": "Serverın IP adresi değişmiş, ping atamıyorum.",
+"terim": [
+"server",
+"ip",
+"ping"
+],
+"sayi": []
+},
+{
+"dosya": "22-telefon.ul",
+"kat": "ingilizce",
+"kos": "telefon",
+"ses": "fettah",
+"ref": "Backup aldık ama restore edemiyoruz.",
+"terim": [
+"backup",
+"restore"
+],
+"sayi": []
+},
+{
+"dosya": "24-gurultu.ul",
+"kat": "sayi",
+"kos": "gurultu",
+"ses": "fettah",
+"ref": "Hata kodu yüz dört, zaman aşımı yazıyor.",
+"terim": [
+"hata",
+"kodu"
+],
+"sayi": [
+"104"
+]
+},
+{
+"dosya": "26-telefon.ul",
+"kat": "sayi",
+"kos": "telefon",
+"ses": "dfki",
+"ref": "Cihazın modeli TM 882.",
+"terim": [
+"modeli"
+],
+"sayi": [
+"882"
+]
+},
+{
+"dosya": "28-telefon.ul",
+"kat": "sayi",
+"kos": "telefon",
+"ses": "fettah",
+"ref": "Masada bin iki yüz elli lira görünüyor ama üç yüz seksen olması lazım.",
+"terim": [
+"lira"
+],
+"sayi": [
+"1250",
+"380"
+]
+},
+{
+"dosya": "30-gurultu.ul",
+"kat": "sayi",
+"kos": "gurultu",
+"ses": "fettah",
+"ref": "On altı tane tabletimiz var, yedisi bağlanmıyor.",
+"terim": [
+"tabletimiz"
+],
+"sayi": [
+"16"
+]
+},
+{
+"dosya": "32-telefon.ul",
+"kat": "uzun",
+"kos": "telefon",
+"ses": "dfki",
+"ref": "Dün akşam kapanışta sistem dondu, bilgisayarı kapatıp açtık, sonra gün sonu alamadık, şimdi de dünkü satışlar görünmüyor.",
+"terim": [
+"kapanışta",
+"sistem",
+"gün",
+"sonu",
+"satışlar"
+],
+"sayi": []
+},
+{
+"dosya": "34-telefon.ul",
+"kat": "uzun",
+"kos": "telefon",
+"ses": "fettah",
+"ref": "Yeni aldığımız tableti sisteme tanıtmaya çalışıyorum, kodu giriyorum fakat cihaz zaten kayıtlı diye uyarı veriyor.",
+"terim": [
+"tableti",
+"kodu",
+"cihaz",
+"kayıtlı",
+"uyarı"
+],
+"sayi": []
+},
+{
+"dosya": "36-gurultu.ul",
+"kat": "uzun",
+"kos": "gurultu",
+"ses": "fettah",
+"ref": "İnternet kesilince çevrimdışı moda geçmesi gerekiyordu ama geçmedi, bütün satışları elle yazdık.",
+"terim": [
+"internet",
+"çevrimdışı",
+"satışları"
+],
+"sayi": []
+},
+{
+"dosya": "38-telefon.ul",
+"kat": "uzun",
+"kos": "telefon",
+"ses": "dfki",
+"ref": "Kullanıcı yetkilerini değiştirdim, kasiyer artık iptal yapamıyor, onu tekrar nasıl açabilirim?",
+"terim": [
+"kullanıcı",
+"yetkilerini",
+"kasiyer",
+"iptal"
+],
+"sayi": []
+},
+{
+"dosya": "40-telefon.ul",
+"kat": "kisa",
+"kos": "telefon",
+"ses": "fettah",
+"ref": "Evet, açık.",
+"terim": [
+"açık"
+],
+"sayi": []
+},
+{
+"dosya": "42-gurultu.ul",
+"kat": "kisa",
+"kos": "gurultu",
+"ses": "fettah",
+"ref": "Yine aynı hata.",
+"terim": [
+"hata"
+],
+"sayi": []
+},
+{
+"dosya": "44-telefon.ul",
+"kat": "kisa",
+"kos": "telefon",
+"ses": "dfki",
+"ref": "Yazıcı açık, kağıt var.",
+"terim": [
+"yazıcı",
+"kağıt"
+],
+"sayi": []
+},
+{
+"dosya": "46-telefon.ul",
+"kat": "kisa",
+"kos": "telefon",
+"ses": "fettah",
+"ref": "Kablo takılı.",
+"terim": [
+"kablo",
+"takılı"
+],
+"sayi": []
+}
+]

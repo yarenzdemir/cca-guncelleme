@@ -1,4 +1,0 @@
-{
- "icerik": "{\"surum\":\"1.5.0\",\"tarih\":1798560129562,\"notlar\":[\"Evden çalışanlar artık hiçbir IP adresi yazmadan, yalnızca işletme koduyla bağlanıyor. Aynı ağda olmak gerekmiyor.\",\"Programa girenler nerede olurlarsa olsunlar CCA Sunucu’daki listede görünüyor.\",\"Bağlantı uçtan uca şifreli ve ücretsiz; koda sahip olan herkes yine onayınızı bekliyor.\",\"Evden bağlanan bilgisayar ses dosyalarını doğrudan kendi internetinden indiriyor.\"],\"sunucu\":{\"surum\":\"1.5.0\",\"dosya\":\"paket/sunucu-1.5.0.ccap\",\"boyut\":1110504,\"sha256\":\"a6c84ec5e9d4f2dbeebb63edbd35a67930e601cdb7575aa5cb6045cd052adcb5\",\"taban\":\"1.3.0\"},\"asistan\":{\"surum\":\"1.5.0\",\"dosya\":\"paket/asistan-1.5.0.ccap\",\"boyut\":4674790,\"sha256\":\"6e447a19f64bae4b4544c3ea47bab07bc0cf9af15e87d626a9bc19b3b8aa2ca8\",\"taban\":\"1.3.0\"}}",
- "imza": "OFK6Kro0G7nJVpXj8TdKCRVM+p6gGz/GJlWMRbYtjHjBntgOlOy17mzfhgn8/i7cRoaLgDj7CA4gGLsoJ7ByCQ=="
-}
